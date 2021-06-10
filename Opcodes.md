@@ -1,4 +1,4 @@
-_`*`_ = case sensitive  
+_`code`_ = case sensitive  
 **`S`** - Start  
 **`E`** - End  
 **`Q`** - Ends all flows, regardless of any pointer's current state  
