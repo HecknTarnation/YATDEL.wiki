@@ -1,13 +1,13 @@
 _`code`_ = case sensitive  
-**`S`** - Start  
-**`E`** - End  
-**`Q`** - Ends all flows, regardless of any pointer's current state  
-**`T`** - new Thread/Pointer (runs the code in the next space, its direction will be set to *dir rule*)  
-**`t`** - new Thread/Pointer (runs the code in the next space, its direction will be set to *dir rule 2*)  
-**`=`** - moves pointer horizontally  
- '|' - moves pointer vertically  
- '<' - changes the pointer's current direction to left  
- '>' - changes the pointer's current direction to right  
+_`S`_ - Start  
+_`E`_ - End  
+_`Q`_ - Ends all pointers, regardless of any pointer's current state  
+_`T`_ - new Thread/Pointer (runs the code in the next space, its direction will be set to *dir rule*)  
+_`t`_ - new Thread/Pointer (runs the code in the next space, its direction will be set to *dir rule 2*)  
+_`=`_ - moves pointer horizontally  
+_`|`_ - moves pointer vertically  
+ _`<`_ - changes the pointer's current direction to left  
+ _`>`_ - changes the pointer's current direction to right  
 '*v' - changes the pointer's current direction to down  
  '^' - changes the pointer's current direction to up  
  '(' - stores the next code(which should be a value) into the thread's stack as a number representing a character, this will occur until a matching ) is found.  
