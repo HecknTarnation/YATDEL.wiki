@@ -1,5 +1,5 @@
-'*' = case sensitive 
-'*S' - Start 
+'*' = case sensitive  
+'*S' - Start  
 '*E' - End 
 '*Q' - Ends all flows, regardless of any pointer's current state 
 '*T' - new Thread/Pointer (runs the code in the next space, its direction will be set to *dir rule*) 
