@@ -1,2 +1,2 @@
-- (Opcodes)[https://github.com/CoolninjaGames/AquaFlow/wiki/Opcodes]
-- (Flow files)[]
+- [Opcodes](https://github.com/CoolninjaGames/AquaFlow/wiki/Opcodes)
+- [Flow files]()
