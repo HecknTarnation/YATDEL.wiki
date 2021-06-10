@@ -28,6 +28,6 @@ _`C`_ - If the pointer's top stack value is positive the pointer will go to *dir
 _`c`_ - If the pointer's top stack value is positive the pointer will go to *dir rule 2*, else *dir rule* (doesn't pop stack)  
  `\` - flow changer (Right <-> Down, Left <-> Up)  
  `/` - flow changer (Right <-> Up, Left <-> Down)  
- `@` replaces a character on the flow (first value on stack = x, second = y, third = character)  
+ `@` - replaces a character on the flow (first value on stack = x, second = y, third = character)  
  `&` - pushes a random number between 0-100 to the stack  
  `?` - moves the pointer in a random direction  
