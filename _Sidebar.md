@@ -3,4 +3,4 @@
 - [Flow files](https://github.com/CoolninjaGames/AquaFlow/wiki/Flow-files)
 
 # Interpreter
-- [Flows.txt]()
+- [Flows.txt](https://github.com/CoolninjaGames/AquaFlow/wiki/Flow.txt)
