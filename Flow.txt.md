@@ -1,1 +1,1 @@
-This file contains paths to all the flow files in a project, in order.
+This file contains paths to all the flow files in a project, in order. The paths can be absolute (not recommended) or relative, to where the interpreter is run from.
