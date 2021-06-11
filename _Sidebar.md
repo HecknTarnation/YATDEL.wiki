@@ -4,3 +4,4 @@
 
 # Interpreter
 - [Flows.txt](https://github.com/CoolninjaGames/AquaFlow/wiki/Flow.txt)
+- [Flags](https://github.com/CoolninjaGames/AquaFlow/wiki/Flags)
