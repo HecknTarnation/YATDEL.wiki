@@ -1,4 +1,4 @@
-'if (!isRule2) {
+`if (!isRule2) {
             switch (dir) {
                 case Left:
                     return Direction.Down;
@@ -20,4 +20,4 @@
                 case Down:
                     return Direction.Right;
             }
-        }'
+        }`
