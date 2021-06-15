@@ -1,5 +1,5 @@
-`if (!isRule2) {  
-            switch (dir) {  
+`if (!isRule2) {  `
+          `  switch (dir) {  `
                 case Left:  
                     return Direction.Down;  
                 case Right:  
