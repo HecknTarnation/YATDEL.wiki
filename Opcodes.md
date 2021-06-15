@@ -31,5 +31,5 @@ _`c`_ - If the pointer's top stack value is positive the pointer will go to *dir
  `@` - replaces a character on the flow (first value on stack = x, second = y, third = character)  
  `&` - pushes a random number between 0-100 to the stack  
  `?` - moves the pointer in a random direction  
- `$` - makes the pointer wait a specific amount of time (the first value on the stack, popped after) before moving again
+ `$` - makes the pointer wait a specific amount of time (the first value on the stack, popped after) before moving again  
  `!` - duplicates the top value of the stack
