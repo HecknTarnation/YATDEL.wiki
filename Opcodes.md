@@ -22,14 +22,14 @@ _`d`_ - divide the top value from the thread's stack to the next one in the stac
 _`I`_ - gets input from the console and pushes it to the pointer's stack  
 _`O`_ - prints the top value from the thread's stack to the console (as a character)  
 _`o`_ - prints the top value from the thread's stack to the console (as a number)  
- `'` - Goes one flow down in the flow stack  
- `"` - Goes a number of flows down in the flow stack, the number being the topmost value in the pointer's stack  
+ `'` - Goes one Abstract down in the flow stack  
+ `"` - Goes a number of Abstracts down in the Abstract stack, the number being the topmost value in the pointer's stack  
  `~` - Makes the pointer's top stack value negative  
 _`C`_ - If the pointer's top stack value is positive the pointer will go to *dir rule*, else *dir rule 2* (doesn't pop stack)  
 _`c`_ - If the pointer's top stack value is positive the pointer will go to *dir rule 2*, else *dir rule* (doesn't pop stack)  
- `\` - flow changer (Right <-> Down, Left <-> Up)  
- `/` - flow changer (Right <-> Up, Left <-> Down)  
- `@` - replaces a character on the flow (first value on stack = x, second = y, third = character)  
+ `\` - mirror (Right <-> Down, Left <-> Up)  
+ `/` - mirror (Right <-> Up, Left <-> Down)  
+ `@` - replaces a character on the Abstract (first value on stack = x, second = y, third = character)  
  `&` - pushes a random number between 0-100 to the stack  
  `?` - moves the pointer in a random direction  
  `$` - makes the pointer wait a specific amount of time (the first value on the stack, popped after) before moving again  
