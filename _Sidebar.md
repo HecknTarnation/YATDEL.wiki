@@ -4,5 +4,5 @@
 - [Direction Rule](https://github.com/HecknTarnation/AquaFlow/wiki/Direction-Rule)
 
 # Interpreter
-- [Flows.txt](https://github.com/CoolninjaGames/AquaFlow/wiki/Flow.txt)
+- [Abstracts.txt](https://github.com/CoolninjaGames/AquaFlow/wiki/Abstracts.txt)
 - [Flags](https://github.com/CoolninjaGames/AquaFlow/wiki/Flags)
