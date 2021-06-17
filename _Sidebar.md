@@ -1,6 +1,6 @@
 # Code specifications
 - [Opcodes](https://github.com/CoolninjaGames/AquaFlow/wiki/Opcodes)
-- [Flow files](https://github.com/CoolninjaGames/AquaFlow/wiki/Flow-files)
+- [Abstract files](https://github.com/CoolninjaGames/AquaFlow/wiki/Abstract-files)
 - [Direction Rule](https://github.com/HecknTarnation/AquaFlow/wiki/Direction-Rule)
 
 # Interpreter
