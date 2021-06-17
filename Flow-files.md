@@ -1,1 +1,0 @@
-A flow file is a file that contains code. The first file in your program should have an `S`. This is where the first pointer will start, and it will be going right. You can navigate up and down flows by using the `'` and the `"` codes. When moving between flows, the pointer's position and direction will be kept and it will start there.
