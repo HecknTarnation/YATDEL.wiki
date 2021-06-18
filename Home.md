@@ -1,2 +1,2 @@
-Welcome to the JABC wiki!
+Welcome to the YATDEL wiki!
 ### Note, the interpreter header is referring to the one I made, you don't have to include those features in your own (especially the "flags"). I do recommend including support for an "Abstracts.txt" file.
