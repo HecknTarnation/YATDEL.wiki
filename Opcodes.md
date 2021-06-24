@@ -22,7 +22,7 @@ _`d`_ - divide the top value from the thread's stack to the next one in the stac
 _`I`_ - gets input from the console and pushes it to the pointer's stack  
 _`O`_ - prints the top value from the thread's stack to the console (as a character)  
 _`o`_ - prints the top value from the thread's stack to the console (as a number)  
- `'` - Goes one Abstract down in the flow stack  
+ `'` - Goes one Abstract down in the list  
  `"` - Goes a number of Abstracts down in the Abstract list, the number being the topmost value in the pointer's stack  
  `~` - Makes the pointer's top stack value negative  
 _`C`_ - If the pointer's top stack value is positive the pointer will go to *dir rule*, else *dir rule 2* (doesn't pop stack)  
